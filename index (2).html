@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Website Informasi Petani Jagung</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4fff2;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(to right,#2e7d32,#8bc34a);
+    color:white;
+    padding:25px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.header-text h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+.header-text p{
+    font-size:18px;
+}
+
+.logo{
+    width:85px;
+    height:auto;
+    background:white;
+    padding:8px;
+    border-radius:15px;
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+    min-width:300px;
+}
+
+.hero-text h2{
+    color:#2e7d32;
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    font-size:17px;
+}
+
+.hero img{
+    width:420px;
+    border-radius:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* SECTION */
+.container{
+    padding:50px;
+}
+
+.title{
+    text-align:center;
+    color:#2e7d32;
+    margin-bottom:35px;
+    font-size:34px;
+}
+
+/* CARD */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+    border-top:8px solid #8bc34a;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.7;
+}
+
+/* BIODATA PETANI */
+.petani-section{
+    background:#e8f5e9;
+    padding:50px;
+}
+
+.petani-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.petani{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.petani img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    margin-bottom:15px;
+    border:4px solid #8bc34a;
+}
+
+.petani h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.petani p{
+    line-height:1.7;
+}
+
+/* WHATSAPP */
+.wa-box{
+    margin:50px;
+    background:#25D366;
+    color:white;
+    text-align:center;
+    padding:40px;
+    border-radius:25px;
+}
+
+.wa-box h2{
+    margin-bottom:15px;
+}
+
+.wa-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 30px;
+    background:white;
+    color:#25D366;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.wa-btn:hover{
+    background:#f1f1f1;
+}
+
+/* FOOTER */
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="header-text">
+        <h1>Sistem Informasi Petani Jagung</h1>
+        <p>Desa Gattareng, Kecamatan Marioriwawo</p>
+    </div>
+
+    <!-- LOGO KAMPUS -->
+    <img src="logo.png" alt="Logo Kampus" class="logo">
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-text">
+        <h2>Website Informasi Petani Jagung</h2>
+
+        <p>
+            Website ini dibuat untuk membantu petani jagung
+            mendapatkan informasi penting mengenai teknik
+            budidaya jagung, harga pasar, pemupukan,
+            jenis bibit unggul, dan penyampaian informasi
+            pertanian secara mudah dan cepat.
+        </p>
+    </div>
+
+    <div class="hero-image">
+        <img src="lahanjagung.jpeg" alt="Lahan Jagung" />
+    </div>
+
+</section>
+
+<!-- INFORMASI -->
+<section class="container">
+
+    <h2 class="title">Informasi Petani Jagung</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>1. Cara Menanam Jagung</h3>
+    <p>🌱 1. Pilih bibit jagung unggul dan berkualitas.</p>
+    <p>🚜 2. Bersihkan lahan dari rumput dan gulma.</p>
+    <p>🪵 3. Gemburkan tanah sebelum penanaman.</p>
+    <p>📏 4. Buat jarak tanam sekitar 70 x 25 cm.</p>
+    <p>🌧️ 5. Tanam jagung saat awal musim hujan.</p>
+    <p>💧 6. Lakukan penyiraman secara rutin.</p>
+    <p>🌿 7. Berikan pupuk sesuai umur tanaman.</p>
+    <p>🐛 8. Cegah hama dengan perawatan berkala.</p>
+    <p>☀️ 9. Pastikan tanaman mendapat sinar matahari cukup.</p>
+    <p>🌽 10. Panen jagung ketika biji sudah kuning dan tua.</p>
+
+</div>
+
+</div>
+    </style>
+                
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>2. Informasi Harga Pasar</h3>
+            <p>
+    <ul>
+        <li>🌽 Harga jagung petani: Rp4.400 - Rp6.700/kg</li>
+        <li>📈 HPP pemerintah 2026: Rp5.500/kg</li>
+        <li>🏪 Harga pasar daerah tertentu: hingga Rp15.000/kg</li>
+        <li>🚚 Harga dapat berubah tergantung kualitas dan lokasi</li>
+        <li>📅 Update harga: Mei 2026</li>
+    </ul>
+</div>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>3. Jenis Bibit Jagung</h3>
+            <p>
+</style>
+    <!-- Gambar Advanta Jago dibuat lebih kecil -->
+<img src="advantajago.jpeg" 
+     alt="Bibit Jagung Advanta"
+     style="width: 220px; height: auto;">
+
+<p>
+    Petani di Desa Gattareng banyak menggunakan bibit
+    <b>Advanta Jagung</b> karena memiliki kualitas unggul
+    dan hasil panen yang baik.
+
+    <ul>
+        <li>🌽 Harga jagung petani: Rp4.400 - Rp6.700/kg</li>
+        <li>📈 HPP pemerintah 2026: Rp5.500/kg</li>
+        <li>🏪 Harga pasar daerah tertentu: hingga Rp15.000/kg</li>
+        <li>🚚 Harga dapat berubah tergantung kualitas dan lokasi</li>
+        <li>📅 Update harga: Mei 2026</li>
+    </ul>
+</div>
+
+</div>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>4. Cara Pemupukan</h3>
+            <p>
+                Gunakan pupuk dasar dan pupuk susulan
+                seperti Urea dan NPK sesuai umur tanaman.
+    <html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jadwal Pemupukan Jagung Merah</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f4f4f4;
+      margin:0;
+      padding:20px;
+    }
+
+    .container{
+      max-width:800px;
+      margin:auto;
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1{
+      text-align:center;
+      color:#b22222;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+    }
+
+    table, th, td{
+      border:1px solid #ccc;
+    }
+
+    th{
+      background:#b22222;
+      color:white;
+      padding:10px;
+    }
+
+    td{
+      padding:10px;
+      text-align:center;
+    }
+
+    .btn{
+      margin-top:20px;
+      padding:12px 20px;
+      background:#228b22;
+      color:white;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    .btn:hover{
+      background:#1e7a1e;
+    }
+
+    #hasil{
+      margin-top:20px;
+      padding:15px;
+      background:#e8ffe8;
+      border-left:5px solid green;
+      display:none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Jadwal Pemupukan Jagung Merah</h1>
+
+  <table>
+    <tr>
+      <th>Umur Tanaman</th>
+      <th>Jenis Pupuk</th>
+      <th>Dosis</th>
+      <th>Tujuan</th>
+    </tr>
+
+    <tr>
+      <td>Sebelum Tanam</td>
+      <td>Pupuk Kandang</td>
+      <td>10–20 ton/ha</td>
+      <td>Memperbaiki tanah</td>
+    </tr>
+
+    <tr>
+      <td>0–7 HST</td>
+      <td>Urea + SP-36 + KCl</td>
+      <td>100kg + 150kg + 100kg</td>
+      <td>Pertumbuhan awal</td>
+    </tr>
+
+    <tr>
+      <td>15–20 HST</td>
+      <td>Urea</td>
+      <td>100 kg/ha</td>
+      <td>Pertumbuhan daun</td>
+    </tr>
+
+    <tr>
+      <td>35–40 HST</td>
+      <td>Urea + KCl</td>
+      <td>100kg + 50kg</td>
+      <td>Pembentukan tongkol</td>
+    </tr>
+  </table>
+
+  <button class="btn" onclick="tampilPesan()">
+    Tampilkan Tips Pemupukan
+  </button>
+
+  <div id="hasil">
+    <h3>Tips Pemupukan Jagung Merah</h3>
+    <ul>
+      <li>Lakukan pemupukan saat tanah lembap.</li>
+      <li>Jangan terlalu banyak memberi urea.</li>
+      <li>Gunakan pupuk organik untuk hasil lebih baik.</li>
+      <li>Pastikan tanaman mendapat cukup air.</li>
+    </ul>
+  </div>
+
+</div>
+
+<script>
+  function tampilPesan(){
+    document.getElementById("hasil").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
+            </p>
+            <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kalkulator Pemupukan Jagung Merah</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f2f7f2;
+      margin:0;
+      padding:20px;
+    }
+
+    .container{
+      max-width:700px;
+      margin:auto;
+      background:white;
+      padding:25px;
+      border-radius:12px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1{
+      text-align:center;
+      color:#2e7d32;
+    }
+
+    label{
+      font-weight:bold;
+      display:block;
+      margin-top:15px;
+    }
+
+    input{
+      width:100%;
+      padding:10px;
+      margin-top:5px;
+      border-radius:8px;
+      border:1px solid #ccc;
+      font-size:16px;
+    }
+
+    button{
+      width:100%;
+      margin-top:20px;
+      padding:12px;
+      background:#2e7d32;
+      color:white;
+      border:none;
+      border-radius:8px;
+      font-size:18px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#1b5e20;
+    }
+
+    .hasil{
+      margin-top:25px;
+      padding:20px;
+      background:#e8f5e9;
+      border-radius:10px;
+    }
+
+    .hasil h2{
+      color:#1b5e20;
+    }
+
+    ul{
+      line-height:1.8;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Pemupukan Jagung Merah</h1>
+
+  <label>Luas Lahan (hektar)</label>
+  <input type="number" id="lahan" placeholder="Contoh: 1">
+
+  <button onclick="hitungPupuk()">Hitung Pemupukan</button>
+
+  <div class="hasil" id="output" style="display:none;">
+    <h2>Hasil Perhitungan</h2>
+
+    <ul id="hasilPupuk"></ul>
+  </div>
+</div>
+
+<script>
+function hitungPupuk(){
+
+  let lahan = parseFloat(document.getElementById("lahan").value);
+
+  if(isNaN(lahan) || lahan <= 0){
+    alert("Masukkan luas lahan yang benar!");
+    return;
+  }
+
+  // Dosis per hektar
+  let kandang = 2000 * lahan;
+  let npkDasar = 250 * lahan;
+  let urea1 = 150 * lahan;
+  let urea2 = 100 * lahan;
+  let npk2 = 200 * lahan;
+  let kcl = 50 * lahan;
+
+  let hasil = `
+    <li><b>Pupuk Kandang:</b> ${kandang.toFixed(0)} kg</li>
+    <li><b>NPK Dasar:</b> ${npkDasar.toFixed(0)} kg</li>
+    <li><b>Urea Umur 10-15 HST:</b> ${urea1.toFixed(0)} kg</li>
+    <li><b>Urea Umur 25-30 HST:</b> ${urea2.toFixed(0)} kg</li>
+    <li><b>NPK Umur 25-30 HST:</b> ${npk2.toFixed(0)} kg</li>
+    <li><b>KCl Umur 40-45 HST:</b> ${kcl.toFixed(0)} kg</li>
+  `;
+
+  document.getElementById("hasilPupuk").innerHTML = hasil;
+  document.getElementById("output").style.display = "block";
+}
+</script>
+
+</body>
+</html>
+        </div>
+
+        <div class="card">
+            <h3>5. Jenis Hama</h3>
+            <p>
+                Hama yang sering muncul yaitu ulat grayak,
+                tikus, dan penggerek batang jagung.
+            </p>
+            <html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hama Jagung Merah</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f5f5f5;
+      margin:0;
+      padding:20px;
+    }
+
+    .container{
+      max-width:900px;
+      margin:auto;
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1{
+      text-align:center;
+      color:#b22222;
+    }
+
+    .card{
+      border:1px solid #ddd;
+      border-radius:10px;
+      padding:15px;
+      margin-top:20px;
+      background:#fafafa;
+    }
+
+    .card h2{
+      color:#228b22;
+    }
+
+    .btn{
+      margin-top:10px;
+      padding:10px 15px;
+      border:none;
+      background:#b22222;
+      color:white;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .btn:hover{
+      background:#8b1a1a;
+    }
+
+    .detail{
+      display:none;
+      margin-top:10px;
+      background:#eef;
+      padding:10px;
+      border-radius:5px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Jenis Hama Jagung Merah</h1>
+
+  <!-- Ulat Grayak -->
+  <div class="card">
+    <h2>Ulat Grayak</h2>
+    <p>Menyerang daun dan pucuk tanaman jagung.</p>
+
+    <button class="btn" onclick="toggleDetail('detail1')">
+      Lihat Detail
+    </button>
+
+    <div class="detail" id="detail1">
+      <p><b>Ciri:</b> Daun berlubang dan ada kotoran ulat.</p>
+      <p><b>Pengendalian:</b> Gunakan perangkap feromon dan insektisida nabati.</p>
+    </div>
+  </div>
+
+  <!-- Penggerek Batang -->
+  <div class="card">
+    <h2>Penggerek Batang</h2>
+    <p>Merusak batang dan tongkol jagung.</p>
+
+    <button class="btn" onclick="toggleDetail('detail2')">
+      Lihat Detail
+    </button>
+
+    <div class="detail" id="detail2">
+      <p><b>Ciri:</b> Batang berlubang dan mudah patah.</p>
+      <p><b>Pengendalian:</b> Bersihkan lahan dan gunakan varietas tahan.</p>
+    </div>
+  </div>
+
+  <!-- Kutu Daun -->
+  <div class="card">
+    <h2>Kutu Daun</h2>
+    <p>Menghisap cairan daun jagung.</p>
+
+    <button class="btn" onclick="toggleDetail('detail3')">
+      Lihat Detail
+    </button>
+
+    <div class="detail" id="detail3">
+      <p><b>Ciri:</b> Daun menggulung dan pertumbuhan lambat.</p>
+      <p><b>Pengendalian:</b> Gunakan musuh alami dan pestisida ringan.</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  function toggleDetail(id){
+    const detail = document.getElementById(id);
+
+    if(detail.style.display === "block"){
+      detail.style.display = "none";
+    } else {
+      detail.style.display = "block";
+    }
+  }
+</script>
+
+</body>
+</html>
+        </div>
+
+        <div class="card">
+            <h3>6. Cara mengatsai Hama dan Jenis penyakit</h3>
+            <p>
+                Informasi pertanian disusun secara rapi
+                agar mudah dipahami petani jagung.
+            </p>
+        <html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Informasi Hama & Penyakit Jagung</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e8f5e9, #f1f8e9);
+    padding:40px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+/* JUDUL */
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.title h1{
+    color:#2e7d32;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.title p{
+    color:#555;
+    font-size:18px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+    border-left:8px solid #43a047;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* HEADER */
+.card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.card-header h2{
+    color:#2e7d32;
+}
+
+/* STATUS */
+.status{
+    background:#c8e6c9;
+    color:#1b5e20;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+/* DESKRIPSI */
+.desc{
+    color:#666;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+/* DETAIL */
+.detail{
+    background:#f9fbe7;
+    padding:15px;
+    border-radius:12px;
+    margin-top:15px;
+    display:none;
+    animation:fade 0.5s;
+}
+
+.detail ul{
+    padding-left:20px;
+}
+
+.detail li{
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+/* BUTTON */
+button{
+    background:linear-gradient(to right,#43a047,#66bb6a);
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:linear-gradient(to right,#2e7d32,#43a047);
+    transform:scale(1.03);
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#666;
+}
+
+/* ANIMASI */
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- JUDUL -->
+    <div class="title">
+        <h1>🌽 Informasi Hama & Penyakit Jagung</h1>
+        <p>Panduan Petani Jagung Merah untuk Mengatasi Hama dan Penyakit</p>
+    </div>
+
+    <!-- CARD 1 -->
+    <div class="card">
+
+        <div class="card-header">
+            <h2>Ulat Grayak</h2>
+            <div class="status">Berbahaya</div>
+        </div>
+
+        <p class="desc">
+            Hama ini menyerang daun dan pucuk tanaman jagung sehingga
+            pertumbuhan tanaman menjadi terganggu.
+        </p>
+
+        <button onclick="toggleDetail('detail1')">
+            Lihat Cara Mengatasi
+        </button>
+
+        <div class="detail" id="detail1">
+            <ul>
+                <li>Gunakan insektisida nabati.</li>
+                <li>Bersihkan gulma di sekitar tanaman.</li>
+                <li>Lakukan pengecekan tanaman setiap hari.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+
+        <div class="card-header">
+            <h2>Penggerek Batang</h2>
+            <div class="status">Waspada</div>
+        </div>
+
+        <p class="desc">
+            Penggerek batang dapat menyebabkan batang berlubang
+            dan tanaman mudah roboh.
+        </p>
+
+        <button onclick="toggleDetail('detail2')">
+            Lihat Cara Mengatasi
+        </button>
+
+        <div class="detail" id="detail2">
+            <ul>
+                <li>Gunakan pestisida sesuai dosis.</li>
+                <li>Buang batang yang terserang.</li>
+                <li>Gunakan bibit jagung unggul.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+
+        <div class="card-header">
+            <h2>Kutu Daun</h2>
+            <div class="status">Sedang</div>
+        </div>
+
+        <p class="desc">
+            Kutu daun menghisap cairan tanaman sehingga daun menjadi
+            menggulung dan pertumbuhan terhambat.
+        </p>
+
+        <button onclick="toggleDetail('detail3')">
+            Lihat Cara Mengatasi
+        </button>
+
+        <div class="detail" id="detail3">
+            <ul>
+                <li>Semprot air sabun ringan.</li>
+                <li>Gunakan musuh alami seperti kumbang.</li>
+                <li>Jaga kebersihan area lahan.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+
+        <div class="card-header">
+            <h2>Penyakit Bulai</h2>
+            <div class="status">Bahaya</div>
+        </div>
+
+        <p class="desc">
+            Penyakit bulai menyebabkan daun berubah warna
+            menjadi putih kekuningan.
+        </p>
+
+        <button onclick="toggleDetail('detail4')">
+            Lihat Cara Mengatasi
+        </button>
+
+        <div class="detail" id="detail4">
+            <ul>
+                <li>Gunakan benih tahan penyakit.</li>
+                <li>Cabut tanaman yang terinfeksi.</li>
+                <li>Lakukan rotasi tanaman.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>🌱 Website Informasi Petani Jagung Merah</p>
+    </div>
+
+</div>
+
+<script>
+
+function toggleDetail(id){
+
+    let detail = document.getElementById(id);
+
+    if(detail.style.display === "block"){
+        detail.style.display = "none";
+    }else{
+        detail.style.display = "block";
+    }
+
+}
+
+</script>
+
+</body>
+</html>
+        
+        </div>
+
+        <div class="card">
+            <h3>7. Menyampaikan Informasi</h3>
+            <p>
+                Informasi pertanian dapat disampaikan
+                melalui kelompok tani dan media sosial.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BIODATA PETANI -->
+<section class="petani-section">
+
+    <h2 class="title">Data Petani Jagung</h2>
+
+    <div class="petani-cards">
+
+        <!-- PETANI 1 -->
+        <div class="petani">
+
+            <img src="hamzah.jpeg" alt="Petani">
+
+            <h3>Hamzah S.Pd</h3>
+
+            <p>
+                <b>Umur:</b> 33 Tahun <br>
+                <b>Pekerjaan:</b> Petani Jagung <br>
+                <b>Alamat:</b> Waepute Desa Gattareng <br>
+                <b>Luas Lahan:</b> 1 Hektar
+            </p>
+
+        </div>
+
+        <!-- PETANI 2 -->
+        <div class="petani">
+
+            <img src="murniati.jpeg" alt="Petani">
+
+            <h3>Murniati</h3>
+
+            <p>
+                <b>Umur:</b> 56 Tahun <br>
+                <b>Pekerjaan:</b> Petani Jagung <br>
+                <b>Alamat:</b> Talumae Desa Gattareng <br>
+                <b>Luas Lahan:</b> 1,5 Hektar
+            </p>
+
+        </div>
+
+        <!-- PETANI 3 -->
+        <div class="petani">
+
+            <img src="hariani.jpeg" alt="Petani">
+
+            <h3>Hariani</h3>
+
+            <p>
+                <b>Umur:</b> 57 Tahun <br>
+                <b>Pekerjaan:</b> Petani Jagung <br>
+                <b>Alamat:</b> Waepute Desa Gattareng <br>
+                <b>Luas Lahan:</b> 2 Hektar
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHATSAPP -->
+<section class="wa-box">
+
+    <h2>Hubungi Admin Informasi Pertanian</h2>
+
+    <p>
+        Klik tombol WhatsApp di bawah untuk mendapatkan
+        informasi terbaru mengenai pertanian jagung.
+    </p>
+
+    <a href="https://wa.me/6281234567890"
+       target="_blank"
+       class="wa-btn">
+
+       Hubungi WhatsApp
+
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+        © 2026 Website Informasi Petani Jagung |
+        Desa Gattareng Kecamatan Marioriwawo Kab soppeng
+    </p>
+
+    </P>
+    KKNT UNIVERSITAS LAMAPPAPOLEONRO SOPPENG
+    </P>
+
+
+</footer>
+
+</body>
+</html>
